@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Language Tutor",
+  "description": "An interactive language tutor powered by Gemini. Practice your pronunciation by speaking sentences and get instant feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
